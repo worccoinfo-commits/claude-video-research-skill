@@ -120,6 +120,12 @@ No. `fetch_youtube_intel.py` works out of the box using YouTube's public RSS and
 
 ---
 
+## Companion MCP Server
+
+Pair this skill with [**`youtube-outlier-research-mcp`**](https://github.com/worccoinfo-commits/youtube-outlier-research-mcp) (zero-dependency MCP server for Claude Code, Claude Desktop, and Cursor) to discover breakout YouTube outlier videos across niches and hand them directly into this skill's fact-check & storyboard pipeline.
+
+---
+
 ## License
 
 MIT — see [LICENSE](LICENSE). Contributions and PRs are welcome!
