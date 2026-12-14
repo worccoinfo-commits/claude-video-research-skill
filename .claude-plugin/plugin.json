@@ -1,0 +1,19 @@
+{
+  "name": "claude-video-research-skill",
+  "version": "1.0.0",
+  "description": "Zero-API Claude Code skill to research data, analyze YouTube outliers, fact-check statistics, and generate video-ready scripts, storyboards, and chart data for Remotion, Manim, Kling, and Veo.",
+  "author": {
+    "name": "worccoinfo-commits"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "claude-skills",
+    "video-generation",
+    "youtube-research",
+    "fact-checking",
+    "remotion",
+    "manim",
+    "ai-video"
+  ]
+}

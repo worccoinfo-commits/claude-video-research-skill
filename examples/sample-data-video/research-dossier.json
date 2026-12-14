@@ -1,0 +1,42 @@
+{
+  "topic": "How AI Research Pipelines Cut Video Production Time by 78%",
+  "slug": "sample-data-video",
+  "generated_at": "2026-12-14T18:00:00Z",
+  "target_format": "short",
+  "target_duration_seconds": 35,
+  "verified_facts": [
+    {
+      "id": "F1",
+      "claim": "Short-form video share rose from 41% in Q1-2025 to 72% in Q1-2026.",
+      "value": "41% -> 72% (+75.6%)",
+      "dataset_ref": "sample-metrics.csv#row-1..5",
+      "source_title": "Sample Creator Production Dataset",
+      "published_date": "2026-04-01",
+      "confidence": "high"
+    },
+    {
+      "id": "F2",
+      "claim": "Average production time per video dropped from 9.5 hours to 2.1 hours over five quarters.",
+      "value": "9.5h -> 2.1h (-77.9%)",
+      "dataset_ref": "sample-metrics.csv#row-1..5",
+      "source_title": "Sample Creator Production Dataset",
+      "published_date": "2026-04-01",
+      "confidence": "high"
+    }
+  ],
+  "hooks": [
+    {
+      "style": "contrarian_stat",
+      "text": "Most creators still spend nearly 10 hours researching one video—yet teams using structured data pipelines just cut that to 2.1 hours.",
+      "fact_ids": ["F2"]
+    },
+    {
+      "style": "visual_proof",
+      "text": "Look at these two lines crossing: short-form output jumped to 72% while production time collapsed by 78%.",
+      "fact_ids": ["F1", "F2"]
+    }
+  ],
+  "gaps_or_warnings": [
+    "Sample dataset is illustrative; replace with your own CSV or fetched web/YouTube sources for production."
+  ]
+}

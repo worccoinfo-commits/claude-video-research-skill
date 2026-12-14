@@ -1,0 +1,56 @@
+{
+  "title": "How AI Research Pipelines Cut Video Production Time by 78%",
+  "slug": "sample-data-video",
+  "format": "short",
+  "aspect_ratio": "9:16",
+  "fps": 30,
+  "wpm_assumed": 165,
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "start_sec": 0,
+      "end_sec": 8,
+      "beat": "hook",
+      "narration": "Most creators still spend nearly ten hours researching and scripting a single video. Look at what happens when you automate the research layer.",
+      "visual_type": "kinetic_text",
+      "visual_prompt": "Bold minimalist kinetic typography on dark charcoal canvas: '9.5 HOURS -> 2.1 HOURS' with subtle red-to-emerald glow.",
+      "on_screen_text": "9.5 hrs -> 2.1 hrs",
+      "fact_ids": ["F2"]
+    },
+    {
+      "scene_id": "S02",
+      "start_sec": 8,
+      "end_sec": 18,
+      "beat": "evidence",
+      "narration": "Across five quarters, short-form video share surged from forty-one percent to seventy-two percent. Volume exploded, but manual workflows could not keep up.",
+      "visual_type": "chart",
+      "visual_prompt": "Animated line chart rising smoothly from 41% in Q1-2025 to 72% in Q1-2026 with glowing peak marker.",
+      "chart_ref": "C1",
+      "on_screen_text": "41% -> 72% Short-Form Share",
+      "fact_ids": ["F1"]
+    },
+    {
+      "scene_id": "S03",
+      "start_sec": 18,
+      "end_sec": 28,
+      "beat": "evidence",
+      "narration": "Teams that moved to source-verified research dossiers dropped average production time from nine point five hours down to two point one hours—a seventy-eight percent cut.",
+      "visual_type": "chart",
+      "visual_prompt": "Animated descending bar chart from 9.5h down to 2.1h with '-77.9%' badge popping in.",
+      "chart_ref": "C2",
+      "on_screen_text": "-78% Production Time",
+      "fact_ids": ["F2"]
+    },
+    {
+      "scene_id": "S04",
+      "start_sec": 28,
+      "end_sec": 35,
+      "beat": "cta",
+      "narration": "Stop writing scripts from blank tabs. Start with verified data, pass the fact-check gate, and render straight to video.",
+      "visual_type": "screen_recording",
+      "visual_prompt": "Clean terminal animation showing validate_dossier.py printing PASS in green.",
+      "on_screen_text": "Fact-Check Gate: PASS",
+      "fact_ids": []
+    }
+  ]
+}

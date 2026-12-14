@@ -1,0 +1,105 @@
+{
+  "dataset_name": "sample-metrics",
+  "source_file": "sample-metrics.csv",
+  "generated_at": "2026-12-14T17:55:54.388410+00:00",
+  "row_count": 5,
+  "label_column": "Quarter",
+  "column_summaries": {
+    "ShortFormVideoSharePct": {
+      "count": 5,
+      "min": {
+        "label": "Q1-2025",
+        "value": 41.0,
+        "dataset_ref": "sample-metrics.csv#row-1"
+      },
+      "max": {
+        "label": "Q1-2026",
+        "value": 72.0,
+        "dataset_ref": "sample-metrics.csv#row-5"
+      },
+      "mean": 56.2,
+      "median": 56.0,
+      "first_to_last_change_pct": 75.61
+    },
+    "AvgProductionHours": {
+      "count": 5,
+      "min": {
+        "label": "Q1-2026",
+        "value": 2.1,
+        "dataset_ref": "sample-metrics.csv#row-5"
+      },
+      "max": {
+        "label": "Q1-2025",
+        "value": 9.5,
+        "dataset_ref": "sample-metrics.csv#row-1"
+      },
+      "mean": 5.46,
+      "median": 5.1,
+      "first_to_last_change_pct": -77.89
+    }
+  },
+  "charts": [
+    {
+      "chart_id": "C1",
+      "title": "ShortFormVideoSharePct by Quarter",
+      "chart_type": "line",
+      "x_label": "Quarter",
+      "y_label": "ShortFormVideoSharePct",
+      "series": [
+        {
+          "label": "Q1-2025",
+          "value": 41.0
+        },
+        {
+          "label": "Q2-2025",
+          "value": 48.0
+        },
+        {
+          "label": "Q3-2025",
+          "value": 56.0
+        },
+        {
+          "label": "Q4-2025",
+          "value": 64.0
+        },
+        {
+          "label": "Q1-2026",
+          "value": 72.0
+        }
+      ],
+      "highlight_index": 4,
+      "caption": "Peak ShortFormVideoSharePct: 72 (Q1-2026). Median: 56. Change first-to-last: +75.61%."
+    },
+    {
+      "chart_id": "C2",
+      "title": "AvgProductionHours by Quarter",
+      "chart_type": "line",
+      "x_label": "Quarter",
+      "y_label": "AvgProductionHours",
+      "series": [
+        {
+          "label": "Q1-2025",
+          "value": 9.5
+        },
+        {
+          "label": "Q2-2025",
+          "value": 7.2
+        },
+        {
+          "label": "Q3-2025",
+          "value": 5.1
+        },
+        {
+          "label": "Q4-2025",
+          "value": 3.4
+        },
+        {
+          "label": "Q1-2026",
+          "value": 2.1
+        }
+      ],
+      "highlight_index": 0,
+      "caption": "Peak AvgProductionHours: 9.5 (Q1-2025). Median: 5.1. Change first-to-last: -77.89%."
+    }
+  ]
+}
